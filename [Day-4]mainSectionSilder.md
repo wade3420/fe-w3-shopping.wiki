@@ -17,7 +17,9 @@
 <br/>
 <br/>
 초기의 slider.js 안의 이벤트핸들러 메소드들을 보면 우선 prev 버튼만 눌렀을때 작동되도록 만든 코드이다. 클릭 이벤트가 일어나면 transitionendEvent() 함수를 호출하여 transitionend 이벤트를 비동기로 기다리는 함수가 하나 생성되는 것이다.( 결국 문제는 이것이였다.)
+
 ```JS
+
   clickEvent() {
     _.on(this.bannerBtns, "click", ({ target }) => {
       switch (target.className) {
