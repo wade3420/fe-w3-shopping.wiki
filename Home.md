@@ -3,7 +3,10 @@
 
 
 먼저, 나의 계획은 이러했다.
-<img width="205" alt="slider" src="https://user-images.githubusercontent.com/68339352/109118308-7fe57800-7786-11eb-856d-6f5f82cb5dc0.PNG">
+
+
+![0001](https://user-images.githubusercontent.com/68339352/109118699-fedab080-7786-11eb-9f73-19b83458e0d9.jpg)
+
 
 
 
